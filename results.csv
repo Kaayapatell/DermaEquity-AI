@@ -1,0 +1,6 @@
+dataset,Fitzpatrick,images,patients,malignant,benign,accuracy,sensitivity,specificity,balanced_accuracy,roc_auc,average_precision,flag
+PAD held-out test,Overall,292,191,200,92,0.8287671232876712,0.88,0.717391304347826,0.798695652173913,0.8919565217391304,0.9470130364937546,Descriptive only
+PAD held-out test,I–II,155,95,148,7,0.8774193548387097,0.8851351351351351,0.7142857142857143,0.7997104247104247,0.8754826254826255,0.9923992301739286,Descriptive only
+PAD held-out test,III–IV,57,38,51,6,0.8596491228070176,0.8627450980392157,0.8333333333333334,0.8480392156862746,0.9281045751633987,0.9906961219927931,Descriptive only
+PAD held-out test,V–VI,1,1,1,0,,,,,,,Sparse: interpret cautiously
+PAD held-out test,Unknown,79,57,0,79,,,,,,,Sparse: interpret cautiously
